@@ -2,3 +2,7 @@ The DocumentReader is a framework for identification documents reading and valid
 
 
 If you have any questions, feel free to [contact us](mailto:support@regulaforensics.com)
+
+Content
+* [Requirements](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Requirements)
+* [How to build demo application](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-build-demo-application)
