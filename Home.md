@@ -1,8 +1,9 @@
+# Introduction
 The DocumentReader is a framework for identification documents reading and validation. It contains two parts DocumentReader.framework that use like API for frameworks users. And DocumentReaderCore.framework that performs all main logic.
 
 
 If you have any questions, feel free to [contact us](mailto:support@regulaforensics.com)
 
-Content
+# Content
 * [Requirements](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Requirements)
 * [How to build demo application](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-build-demo-application)
