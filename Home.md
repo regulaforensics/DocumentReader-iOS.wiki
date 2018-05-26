@@ -7,3 +7,5 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 # Content
 * [Requirements](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Requirements)
 * [How to build demo application](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-build-demo-application)
+* [How to add DocumentReader to your project](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-add-DocumentReader-to-your-project)
+* [Initialization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Initialization)
