@@ -1,0 +1,1 @@
+The **DocumentReader** initialization **works** fully **offline**. It simply use license file that you can get here: [licensing.regulaforensics.com](https://licensing.regulaforensics.com/). You should add that file to your project.
