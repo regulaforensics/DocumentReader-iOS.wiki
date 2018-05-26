@@ -1,0 +1,1 @@
+Copyright © 1992-2018 Regula. All rights reserved.
