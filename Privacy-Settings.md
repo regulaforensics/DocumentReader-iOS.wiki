@@ -1,0 +1,3 @@
+Please note that as of **iOS 10**, access to the camera must be declared ahead of time or the app will crash. Because DocumentReader SDK requests access to the user's camera, usage of the Camera framework must be declared.
+
+This is achieved easily by adding the `NSCameraUsageDescriptionkey` to the `Info.plist` along with usage description string. This usage string is displayed when asking the user to allow access, so localization may be desired depending on your user base.
