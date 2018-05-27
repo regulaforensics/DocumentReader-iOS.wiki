@@ -374,36 +374,36 @@ Constant | Description
 **ft_Exept_In_Tanks** | except in tanks
 **ft_Fast_Track** | passenger using the Fast Track service inthe airport
 **ft_Owner** | owner
-**ft_MRZ_Strings_ICAO_RFID - MRZ strings from ICAO RFID
-**ft_Number_of_Card_Issuance - the number of times a card with this number has been issued
-**ft_Number_of_Card_Issuance_Checksum - number of card issuance checksum
-**ft_Number_of_Card_Issuance_CheckDigit - number of card issuance checkdigit
-**ft_Century_Date_of_Birth - century of birth
-**ft_DLClassCode_A3_From - DL class code A3 valid from
-**ft_DLClassCode_A3_To - DL class codeA3 valid to
-**ft_DLClassCode_A3_Notes - DL class code A3 notes
-**ft_DLClassCode_C2_From - DL class code C2 valid from
-**ft_DLClassCode_C2_To - DL class code C2valid to
-**ft_DLClassCode_C2_Notes - DL class code C2 notes
-**ft_DLClassCode_B2_From - DL class code B2 valid from
-**ft_DLClassCode_B2_To - DL class code B2valid to
-**ft_DLClassCode_B2_Notes - DL class code B2 notes
-**ft_DLClassCode_D2_From - DL class code D2 valid from
-**ft_DLClassCode_D2_To - DL class code D2valid to
-**ft_DLClassCode_D2_Notes - DL class code D2 notes
-**ft_DLClassCode_B2E_From - DL class code B2E valid from
-**ft_DLClassCode_B2E_To - DL class code B2Evalid to
-**ft_DLClassCode_B2E_Notes - DL class code B2E notes
-**ft_DLClassCode_G_From - DL class code G valid from
-**ft_DLClassCode_G_To - DL class codeG valid to
-**ft_DLClassCode_G_Notes - DL class code G notes
-**ft_DLClassCode_J_From - DL class code J valid from
-**ft_DLClassCode_J_To - DL class codeJ valid to
-**ft_DLClassCode_J_Notes - DL class code J notes
-**ft_DLClassCode_LC_From - DL class code LC valid from
-**ft_DLClassCode_LC_To - DL class code LCvalid to
-**ft_DLClassCode_LC_Notes - DL class code LC notes
-**ft_BankCardNumber - bank card number
-**ft_BankCardValidThru - bank card validity
-**ft_TaxNumber - tax number
-**ft_HealthNumber - health insurance number.
+**ft_MRZ_Strings_ICAO_RFID** | MRZ strings from ICAO RFID
+**ft_Number_of_Card_Issuance** | the number of times a card with this number has been issued
+**ft_Number_of_Card_Issuance_Checksum** | number of card issuance checksum
+**ft_Number_of_Card_Issuance_CheckDigit** | number of card issuance checkdigit
+**ft_Century_Date_of_Birth** | century of birth
+**ft_DLClassCode_A3_From** | DL class code A3 valid from
+**ft_DLClassCode_A3_To** | DL class codeA3 valid to
+**ft_DLClassCode_A3_Notes** | DL class code A3 notes
+**ft_DLClassCode_C2_From** | DL class code C2 valid from
+**ft_DLClassCode_C2_To** | DL class code C2valid to
+**ft_DLClassCode_C2_Notes** | DL class code C2 notes
+**ft_DLClassCode_B2_From** | DL class code B2 valid from
+**ft_DLClassCode_B2_To** | DL class code B2valid to
+**ft_DLClassCode_B2_Notes** | DL class code B2 notes
+**ft_DLClassCode_D2_From** | DL class code D2 valid from
+**ft_DLClassCode_D2_To** | DL class code D2valid to
+**ft_DLClassCode_D2_Notes** | DL class code D2 notes
+**ft_DLClassCode_B2E_From** | DL class code B2E valid from
+**ft_DLClassCode_B2E_To** | DL class code B2Evalid to
+**ft_DLClassCode_B2E_Notes** | DL class code B2E notes
+**ft_DLClassCode_G_From** | DL class code G valid from
+**ft_DLClassCode_G_To** | DL class codeG valid to
+**ft_DLClassCode_G_Notes** | DL class code G notes
+**ft_DLClassCode_J_From** | DL class code J valid from
+**ft_DLClassCode_J_To** | DL class codeJ valid to
+**ft_DLClassCode_J_Notes** | DL class code J notes
+**ft_DLClassCode_LC_From** | DL class code LC valid from
+**ft_DLClassCode_LC_To** | DL class code LCvalid to
+**ft_DLClassCode_LC_Notes** | DL class code LC notes
+**ft_BankCardNumber** | bank card number
+**ft_BankCardValidThru** | bank card validity
+**ft_TaxNumber** | tax number
+**ft_HealthNumber** | health insurance number
