@@ -15,6 +15,6 @@ for (Scenario *scenario in docReaderInstance.availableScenarios) {
 }
 ```
 
-Class Scenario contains two main properties:
+Class `Scenario` contains two main properties:
 * **identifier** - string identifier, you should use it to set scenario for DocumentReader SDK.
 * **scenarioDescription** - description of scenario that describe how that scenario could be used.
