@@ -1,4 +1,4 @@
-After [Initialization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Initialization) and [Setup](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Set-Scenario) was finished you could start document scanning process:
+After [Initialization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Initialization) and [Setup](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Setup-Scenario) was finished you could start document scanning process:
 
 ### Swift
 ```swift
