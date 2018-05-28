@@ -13,5 +13,5 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Available Scenarios](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Available-Scenarios)
 * [Setup Scenario](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Setup-Scenario)
 * [Show Scanner](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Show-Scanner)
-* [Handle Scan Result](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Handle-Scan-Result)
+* [Handle scan results](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Handle-Scan-Result)
 * [FieldType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description)
