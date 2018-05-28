@@ -3,27 +3,27 @@ DocumentReader is [available](https://cocoapods.org/pods/DocumentReader) via [Co
 `pod 'DocumentReader'`
 
 And one of library depend on functionality which you want and license abilities:
-* Install Full library edition:
+* Install **Full** library edition:
 
 `pod 'DocumentReaderFull'`
-* Install Core library edition:
+* Install **Core** library edition:
 
 `pod 'DocumentReaderCore'`
-* Install Bounds library edition:
+* Install **Bounds** library edition:
 
 `pod 'DocumentReaderBounds'`
-* Install Barcode library edition:
+* Install **Barcode** library edition:
 
 `pod 'DocumentReaderBarcode'`
-* Install MRZ library edition:
+* Install **MRZ** library edition:
 
 `pod 'DocumentReaderMRZ'`
-* Install MRZ-Barcode library edition:
+* Install **MRZ-Barcode** library edition:
 
 `pod 'DocumentReaderMRZBarcode'`
-* Install OCR library edition:
+* Install **OCR** library edition:
 
 `pod 'DocumentReaderOCR'`
-* Install Bank Card library edition:
+* Install **Bank Card** library edition:
 
 `pod 'DocumentReaderBankCard'`
