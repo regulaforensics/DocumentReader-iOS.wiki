@@ -41,7 +41,7 @@ docReaderInstance.customization.showHintMessages = true/false
 
 ## Status Message
 
-![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/co.regula/nde/aser/creehtIMG_2_iphone8spacegrey_portrait.png)
+![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_2_iphone8spacegrey_portrait.png)
 
 Set a status message next to the frame:
 ```swift
@@ -60,7 +60,7 @@ docReaderInstance.customization.statusTextColor
 
 ## Result Status
 
-![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/co.regula/neaeri/a/creehtIMG_4_iphone8spacegrey_portrait.png)
+![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_4_iphone8spacegrey_portrait.png)
 
 Set the text font for the current status:
 ```swift
@@ -93,7 +93,7 @@ docReaderInstance.customization.showNextPageAnimation = true/false
 
 ## Visual Elements
 
-![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/cloud.regula.by/index.php/apps/files_sharing/ajax/publicpreview.php?x=2880&y=772&a=true&file=IMG_6_iphone8spacegrey_portrait.png)
+![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_6_iphone8spacegrey_portrait.png)
 
 Hex string of visual elements color (one for all):
 ```swift
