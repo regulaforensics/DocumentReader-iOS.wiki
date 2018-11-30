@@ -1,5 +1,3 @@
-# Database prepare and update
-
 ### Prepare database
 For reduce your package size database (db.dat file) can be obtained from network. For donwload db.dat file you should know his identifier, all database identifiers you could find on https://licensing.regulaforensics.com.
 ```swift
