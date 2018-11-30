@@ -19,3 +19,4 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Version](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Version)
 * [Handle scan results](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Handle-scan-results)
 * [FieldType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description)
+* [Localization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Localization)
