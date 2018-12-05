@@ -35,7 +35,7 @@ docReaderInstanse.processParams.sessionLogFolder
 
 ## Scenario
 
-Set proper scenario. You can find information of how to get available scenarios [here](https://github.com/regulaforensics/DocumentReader-Android/wiki/Available-Scenarios):
+Set proper scenario. You can find information of how to get available scenarios [here](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Available-Scenarios):
 ```swift
 docReaderInstance.processParams.scenario = "Barcode"
 ```
