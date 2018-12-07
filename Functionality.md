@@ -74,3 +74,9 @@ If set, camera session will be paused as soon as the result is received:
 ```swift
 docReaderInstanse.functionality.cameraSessionIsPaused = true/false
 ```
+
+## Back or Front camera
+You can set AVCaptureDevice.Position for video session:
+```swift
+docReaderInstanse.functionality.cameraPosition = .front/.back
+```
