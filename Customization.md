@@ -34,9 +34,9 @@ Frame is cropped by camera frame. Any changes with camera frame may alter scanni
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_3_iphone8spacegrey_portrait.png)
 
-Show/hide hint messages during video detection:
+Allows you to change the location of hint messages. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, hint messages will be centered. If multiplier is equal to zero, default location will be used:
 ```swift
-docReaderInstance.customization.showHintMessages = true/false
+docReaderInstanse.customization.statusPositionMultiplier = 0.5
 ```
 
 ## Status Message
@@ -46,6 +46,11 @@ docReaderInstance.customization.showHintMessages = true/false
 Set a status message next to the frame:
 ```swift
 docReaderInstance.customization.status
+```
+
+Turn on/off status message:
+```swift
+docReaderInstanse.customization.showStatusMessages = true/false
 ```
 
 Set the text font for the status message, so-called hint message:
@@ -58,9 +63,14 @@ Hex string of main text status color:
 docReaderInstance.customization.statusTextColor
 ```
 
-## Result Status
+## Result Status Message
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_4_iphone8spacegrey_portrait.png)
+
+Turn on/off result status message:
+```swift
+docReaderInstanse.customization.showResultStatusMessages = true/false
+```
 
 Set the text font for the current status:
 ```swift
@@ -91,6 +101,21 @@ If set, expecting page turn animation will be shown. Turn on/off next page anima
 docReaderInstance.customization.showNextPageAnimation = true/false
 ```
 
+You can set image for help animation. If not set, default image will be used:
+```swift
+docReaderInstanse.customization.helpAnimationImage = icon
+```
+
+You can set front image for multipage animation. If not set, default image will be used:
+```swift
+docReaderInstanse.customization.multipageAnimationFrontImage = icon
+```
+
+You can set back image for multipage animation. If not set, default image will be used:
+```swift
+docReaderInstanse.customization.multipageAnimationBackImage = icon
+```
+
 ## Visual Elements
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_6_iphone8spacegrey_portrait.png)
@@ -118,11 +143,16 @@ Hex string of loading indicator(s) color. You can see it if you press the captur
 docReaderInstance.customization.activityIndicatorColor
 ```
 
-## Background Mask
+## Background
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_8_iphone8spacegrey_portrait.png)
 
 If set, background will be darkened around the document detection frame. Show/hide background mask:
 ```swift
 docReaderInstance.customization.showBackgroundMask = true/false
+```
+
+Allows to set image within [camera frame](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Customization#camera-frame):
+```swift
+docReaderInstanse.customization.borderBackgroundImage = icon
 ```
