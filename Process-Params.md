@@ -13,6 +13,7 @@ docReaderInstance.processParams.dateFormat = "dd-mm-yyyy"
 ```
 
 ## Logs
+
 If set, CORE logs will be written to logcat:
 ```swift
 docReaderInstanse.processParams.logs = true/false
@@ -21,6 +22,11 @@ docReaderInstanse.processParams.logs = true/false
 If set, input images will be saved (in case of reading problems). Turn on/off images saving:
 ```swift
 docReaderInstanse.processParams.debugSaveImages = true/false
+```
+
+If set, input images will be cropped and saved. Turn on/off image saving:
+```swift
+docReaderInstanse.processParams.debugSaveCroppedImages = true/false
 ```
 
 If set, deep logs will be saved (in case of reading problems). Turn on/off logs saving:
