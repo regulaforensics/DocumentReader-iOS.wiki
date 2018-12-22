@@ -37,11 +37,16 @@ Show/hide skip next page button:
 docReaderInstanse.functionality.showSkipNextPageButton = true/false
 ```
 
-## Motion Control
+## Detection
 
 DocumentReader will receive data from Motion Sensor and pause scanning when device is moving. Turn on/off video capture motion control:
 ```swift
 docReaderInstanse.functionality.videoCaptureMotionControl = true/false
+```
+
+If set, scanning will be paused while camera is focusing (it can decrease camera processing speed):
+```swift
+docReaderInstanse.functionality.skipFocusingFrames = true/false
 ```
 
 ## Orientation
