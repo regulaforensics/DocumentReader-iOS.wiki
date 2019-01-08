@@ -34,7 +34,7 @@ Frame is cropped by camera frame. Any changes with camera frame may alter scanni
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_3_iphone8spacegrey_portrait.png)
 
-Allows you to change the location of hint messages. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, hint messages will be centered. If multiplier is equal to zero, default location will be used:
+Allows you to change the location of the hint messages in portrait mode and the status message in landscape mode. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your messages will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, messages will be centered. If multiplier is equal to zero, default location will be used:
 ```swift
 docReaderInstanse.customization.statusPositionMultiplier = 0.5
 ```
