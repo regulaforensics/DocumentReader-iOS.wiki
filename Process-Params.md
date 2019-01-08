@@ -49,16 +49,16 @@ docReaderInstance.processParams.scenario = "Barcode"
 ## Barcode Types
 Set the types of barcode that you wish to process:
 ```swift
-docReader.processParams.barcodeTypes = [BarcodeType.Aztec.rawValue, BarcodeType.QR.rawValue]
+docReaderInstance.processParams.barcodeTypes = [BarcodeType.Aztec.rawValue, BarcodeType.QR.rawValue]
 ```
 
 ## Filters
 Set the list of the document ID's to process. All documents will be processed, if empty:
 ```swift
-docReader.processParams.documentIDList = [-274257313, -2004898043]
+docReaderInstance.processParams.documentIDList = [-274257313, -2004898043]
 ```
 
 If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of field types that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
 ```swift
-docReader.processParams.fieldTypesFilter = [FieldType.ft_Date_of_Expiry.rawValue]
+docReaderInstance.processParams.fieldTypesFilter = [FieldType.ft_Date_of_Expiry.rawValue]
 ```
