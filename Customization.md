@@ -24,7 +24,7 @@ Defines the shape of document bounds border. Use one of **CameraFrameShapeType**
 docReaderInstance.customization.cameraFrameShapeType = CameraFrameShapeType.corners
 ```
 
-Defines the length (dp) of the corner side in shape mode **CameraFrameShapeType.CORNER**:
+Defines the length (dp) of the corner side in shape mode **CameraFrameShapeType.corners**:
 ```swift
 docReaderInstance.customization.cameraFrameLineLength
 ```
