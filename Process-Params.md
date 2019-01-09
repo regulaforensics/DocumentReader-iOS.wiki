@@ -47,7 +47,7 @@ docReaderInstance.processParams.scenario = "Barcode"
 ```
 
 ## Barcode Types
-Set the types of barcode that you wish to process:
+Set the types of [barcodes](https://github.com/regulaforensics/DocumentReader-iOS/wiki/BarcodeType-description) that you wish to process:
 ```swift
 docReaderInstance.processParams.barcodeTypes = [BarcodeType.Aztec.rawValue, BarcodeType.QR.rawValue]
 ```
