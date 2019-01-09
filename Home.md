@@ -7,6 +7,8 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 # Content
 * [Requirements](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Requirements)
 * [How to build demo application](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-build-demo-application)
+* [Core](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Core)
+* Scenarios
 * [How to add DocumentReader to your project](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-add-DocumentReader-to-your-project)
 * [Database prepare and update](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Database-prepare-and-update)
 * [Initialization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Initialization)
@@ -18,5 +20,10 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Functionality](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Functionality)
 * [Version](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Version)
 * [Handle scan results](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Handle-scan-results)
-* [FieldType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description)
+* Enumerations
+  * [FieldType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description)
+  * [GraphicFieldType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/GraphicFieldType-description)
+  * [BarcodeType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/BarcodeType-description)
+  * [CameraFrameShapeType description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/CameraFrameShapeType-description)
+  * [DocReaderOrientation description](https://github.com/regulaforensics/DocumentReader-iOS/wiki/DocReaderOrientation-description)
 * [Localization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Localization)
