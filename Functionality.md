@@ -17,7 +17,7 @@ Show/hide torch button:
 docReaderInstanse.functionality.showTorchButton = true/false
 ```
 
-You can close camera view manually by using **DocumentReader.Instance().stopScanner()** function. Show/hide close button:
+You can close camera view manually by using `DocumentReader.Instance().stopScanner()` function. Show/hide close button:
 ```swift
 docReaderInstanse.functionality.showCloseButton = true/false
 ```
@@ -51,15 +51,15 @@ docReaderInstanse.functionality.skipFocusingFrames = true/false
 
 ## Orientation
 
-Defines orientation of activities by using one of **DocReaderOrientation** members:
+Defines orientation of activities by using one of [`DocReaderOrientation`](https://github.com/regulaforensics/DocumentReader-iOS/wiki/DocReaderOrientation-description) members:
 ```swift
 docReaderInstanse.functionality.orientation = DocReaderOrientation.PORTRAIT
 ```
 
 ## Video settings
-Set the frame resolution. Use on of **AVCaptureSession.Preset** members:
+Set the frame resolution. Use on of [`AVCaptureSession.Preset`](https://developer.apple.com/documentation/avfoundation/avcapturesession/preset) members:
 ```swift
-docReaderInstanse.functionality.videoSessionPreset = AVCaptureSession.Preset
+docReaderInstanse.functionality.videoSessionPreset = AVCaptureSession.Preset.hd1920x1080
 ```
 
 ## Skip Frames
@@ -81,7 +81,7 @@ docReaderInstanse.functionality.cameraSessionIsPaused = true/false
 ```
 
 ## Back or Front camera
-You can set AVCaptureDevice.Position for video session:
+You can set [`AVCaptureDevice.Position`](https://developer.apple.com/documentation/avfoundation/avcapturedevice/position) for video session:
 ```swift
-docReaderInstanse.functionality.cameraPosition = .front/.back
+docReaderInstanse.functionality.cameraPosition = AVCaptureDevice.Position.back
 ```
