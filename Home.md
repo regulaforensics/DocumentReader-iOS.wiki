@@ -8,7 +8,7 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Requirements](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Requirements)
 * [How to build demo application](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-build-demo-application)
 * [Core](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Core)
-* Scenarios
+* [Scenarios](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Scenarios)
 * [How to add DocumentReader to your project](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-add-DocumentReader-to-your-project)
 * [Database prepare and update](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Database-prepare-and-update)
 * [Initialization](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Initialization)
