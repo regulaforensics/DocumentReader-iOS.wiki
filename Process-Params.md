@@ -58,7 +58,7 @@ Set the list of the document ID's to process. All documents will be processed, i
 docReaderInstance.processParams.documentIDList = [-274257313, -2004898043]
 ```
 
-If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of field types that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
+If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of [field types](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description) that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
 ```swift
 docReaderInstance.processParams.fieldTypesFilter = [FieldType.ft_Date_of_Expiry.rawValue]
 ```
