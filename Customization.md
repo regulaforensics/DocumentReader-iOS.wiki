@@ -19,7 +19,7 @@ Hex string of document bounds border color in document detected state:
 docReaderInstance.customization.cameraFrameActiveColor
 ```
 
-Defines the shape of document bounds border. Use one of **CameraFrameShapeType** members:
+Defines the shape of document bounds border. Use one of [`CameraFrameShapeType`](https://github.com/regulaforensics/DocumentReader-iOS/wiki/CameraFrameShapeType-description) members:
 ```swift
 docReaderInstance.customization.cameraFrameShapeType = CameraFrameShapeType.corners
 ```
