@@ -36,7 +36,7 @@ Comparison table of available scenarios vs results is below
 | **Ocr**| A | X | O |  | X |X  | O |  
 | **FullProcess**| A | X | O |O  | X | O | X |
 | **CreditCard**|   | X |  |  |  |  |  |X 
-| **Id3Rus**| A | X | O |  | X |X  | O | 
+| **Id3Rus**| | X | O |  | X |X  | O | 
 
 **A** - the option is available for this scenario.
 
