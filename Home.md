@@ -5,7 +5,7 @@ We have provided a simple application that demonstrates the ***API*** calls you 
 If you have any questions, feel free to [contact us](mailto:support@regulaforensics.com)
 
 # Content
-* [Requirements](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Requirements)
+* [Requirements](wiki/Requirements)
 * [How to build demo application](https://github.com/regulaforensics/DocumentReader-iOS/wiki/How-to-build-demo-application)
 * [Core](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Core)
 * [Scenarios](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Scenarios)
