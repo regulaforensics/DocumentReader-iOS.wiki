@@ -41,13 +41,13 @@ docReaderInstanse.processParams.sessionLogFolder
 
 ## Scenario
 
-Set proper scenario. You can find information of how to get available scenarios [here](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Available-Scenarios):
+Set proper scenario. You can find information of how to get available scenarios [here](Available-Scenarios):
 ```swift
 docReaderInstance.processParams.scenario = "Barcode"
 ```
 
 ## Barcode Types
-Set the types of [barcodes](https://github.com/regulaforensics/DocumentReader-iOS/wiki/BarcodeType-description) that you wish to process:
+Set the types of [barcodes](BarcodeType-description) that you wish to process:
 ```swift
 docReaderInstance.processParams.barcodeTypes = [BarcodeType.Aztec.rawValue, BarcodeType.QR.rawValue]
 ```
@@ -58,7 +58,7 @@ Set the list of the document ID's to process. All documents will be processed, i
 docReaderInstance.processParams.documentIDList = [-274257313, -2004898043]
 ```
 
-If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of [field types](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description) that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
+If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of [field types](FieldType-description) that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
 ```swift
 docReaderInstance.processParams.fieldTypesFilter = [FieldType.ft_Date_of_Expiry.rawValue]
 ```
