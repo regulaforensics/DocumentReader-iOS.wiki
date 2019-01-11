@@ -1,4 +1,4 @@
-You can find sources of demo application [here](DocumentReader-iOS). You could easily use framework in both languages Swift or Objective C.
+You can find sources of demo application [here](regulaforensics/DocumentReader-iOS). You could easily use framework in both languages Swift or Objective C.
 1.  Download or clone current repository using command  `git clone https://github.com/regulaforensics/DocumentReader-iOS.git`.
 2.  Download and install latest  [Xcode](https://developer.apple.com/xcode/download).
 3. Get trial license for demo application at  [licensing.regulaforensics.com](https://licensing.regulaforensics.com/)  (`regula.license`  file).
