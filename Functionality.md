@@ -6,7 +6,7 @@ Set this setting to override default cropping frame on camera activity provided 
 ```swift
 docReaderInstanse.functionality.cameraFrame = DocReaderFrame.max
 ```
-Frame is cropped by camera frame. If you set the camera frame to full screen, CORE will crop frame by phone borders. Using this setting may lead to lower performance because of huge frame size. Any changes which are connected with camera frame alter scanning process. You can also set the [camera frame width](https://github.com/regulaforensics/DocumentReader-iOS/wiki/Customization#camera-frame).
+Frame is cropped by camera frame. If you set the camera frame to full screen, CORE will crop frame by phone borders. Using this setting may lead to lower performance because of huge frame size. Any changes which are connected with camera frame alter scanning process. You can also set the [camera frame width](Customization#camera-frame).
 
 ## Buttons
 
@@ -51,7 +51,7 @@ docReaderInstanse.functionality.skipFocusingFrames = true/false
 
 ## Orientation
 
-Defines orientation of activities by using one of [`DocReaderOrientation`](https://github.com/regulaforensics/DocumentReader-iOS/wiki/DocReaderOrientation-description) members:
+Defines orientation of activities by using one of [`DocReaderOrientation`](DocReaderOrientation-description) members:
 ```swift
 docReaderInstanse.functionality.orientation = DocReaderOrientation.PORTRAIT
 ```
