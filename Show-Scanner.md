@@ -1,4 +1,4 @@
-After [Initialization](wiki/Initialization) and [Setup](wiki/Setup-Scenario) was finished you could start document scanning process:
+After [Initialization](Initialization) and [Setup](Setup-Scenario) was finished you could start document scanning process:
 
 ### Swift
 ```swift
