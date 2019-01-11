@@ -1,1 +1,1 @@
-Copyright © 1992-2018 Regula. All rights reserved.
+Copyright © 1992-2019 Regula. All rights reserved.
