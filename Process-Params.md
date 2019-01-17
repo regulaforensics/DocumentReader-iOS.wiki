@@ -14,7 +14,7 @@ docReaderInstance.processParams.dateFormat = "dd-mm-yyyy"
 
 ## Logs
 
-If set, CORE logs will be written to logcat:
+If set, CORE logs will be written to the console:
 ```swift
 docReaderInstanse.processParams.logs = true/false
 ```
