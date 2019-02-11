@@ -23,4 +23,4 @@ docReaderInstance.runAutoUpdate(databaseID: "Full", progressHandler: { (progress
 When operation is completed successfully, `db.dat` file will get to resources after update and will be used in next initialization.
 
 ### Add database manually
-You can manually add database (`db.dat` file) to the project. First of all, follow the next link [licensing.regulaforensics.com](https://licensing.regulaforensics.com/), select page "Databases" and download `db.dat` file. After this add `db.dat` file to your project in the same way as `regula.license` file
+You can manually add database (`db.dat` file) to the project. First of all, follow the next link [licensing.regulaforensics.com](https://licensing.regulaforensics.com/), select page "Databases" and download `db.dat` file. After this add `db.dat` file to your project in the same way as `regula.license` file.
