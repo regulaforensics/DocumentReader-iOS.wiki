@@ -10,7 +10,7 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Core](wiki/Core)
 * [Scenarios](wiki/Scenarios)
 * [How to add DocumentReader to your project](wiki/How-to-add-DocumentReader-to-your-project)
-* [Database prepare and update](wiki/Database-prepare-and-update)
+* [Database](wiki/Database)
 * [Initialization](wiki/Initialization)
 * [Privacy Settings](wiki/Privacy-Settings)
 * [Available Scenarios](wiki/Available-Scenarios)
