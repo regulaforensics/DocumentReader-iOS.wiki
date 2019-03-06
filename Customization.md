@@ -30,15 +30,6 @@ docReaderInstance.customization.cameraFrameLineLength
 ```
 Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover [Functionality](Functionality#camera-frame) page to find out how to do it.
 
-## Hint Messages
-
-![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_3_iphone8spacegrey_portrait.png)
-
-Allows you to change the location of the hint messages in portrait mode and the status message in landscape mode. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your messages will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, messages will be centered. If multiplier is equal to zero, default location will be used:
-```swift
-docReaderInstanse.customization.statusPositionMultiplier = 0.5
-```
-
 ## Status Message
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_2_iphone8spacegrey_portrait.png)
@@ -63,6 +54,11 @@ Hex string of main text status color:
 docReaderInstance.customization.statusTextColor
 ```
 
+Allows you to change the location of the status. For example, if you set the multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, the message will be centered. If multiplier is equal to zero, default location will be used:
+```swift
+docReaderInstanse.customization.statusPositionMultiplier = 0.5
+```
+
 ## Result Status Message
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_4_iphone8spacegrey_portrait.png)
@@ -85,6 +81,11 @@ docReaderInstance.customization.resultStatusTextColor
 Hex string of current text status background color:
 ```swift
 docReaderInstance.customization.resultStatusBackgroundColor
+```
+
+Allows you to change the location of the results status. For example, if you set the multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, the message will be centered. If multiplier is equal to zero, default location will be used:
+```java
+docReaderInstanse.customization.resultStatusPositionMultiplier = 0.5
 ```
 
 ## Animation
