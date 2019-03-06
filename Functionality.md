@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-iOS/master/screenshots/IMG_1_iphone8spacegrey_portrait.png)
 
-Set this setting to override default cropping frame on camera activity provided by scenario using one of **DocReaderFrame** members:
+Set this setting to override default cropping frame on camera activity provided by scenario using one of [**DocReaderFrame**](DocReaderFrame-description) members:
 ```swift
 docReaderInstanse.functionality.cameraFrame = DocReaderFrame.max
 ```
