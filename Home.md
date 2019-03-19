@@ -15,10 +15,7 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Privacy Settings](wiki/Privacy-Settings)
 * [Available Scenarios](wiki/Available-Scenarios)
 * [Show Scanner](wiki/Show-Scanner)
-* [Process Params](wiki/Process-Params)
-* [Customization](wiki/Customization)
-* [Functionality](wiki/Functionality)
-* [Version](wiki/Version)
+* [Custom settings](wiki/Custom-settings)
 * [Handle scan results](wiki/Handle-scan-results)
 * [Localization](wiki/Localization)
 
