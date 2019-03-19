@@ -6,13 +6,13 @@
   * [Scenario](#scenario)
   * [Barcode Types](#barcode-types)
   * [Filters](#filters)
+  * [Detection](#detection)
 * [Functionality](#functionality)
   * [Camera Frame](#camera-frame)
   * [Buttons](#buttons)
-  * [Detection](#detection)
+  * [Detection](#detection-1)
   * [Orientation](#orientation)
   * [Video Settings](#video-settings)
-  * [Skip Frames](#skip-frames)
   * [Single Result](#single-result)
   * [Camera Session](#camera-session)
   * [Back or Front camera](#back-or-front-camera)
@@ -93,6 +93,12 @@ If you read document which contains MRZ, all fields will be extracted. If you re
 docReaderInstance.processParams.fieldTypesFilter = [FieldType.ft_Date_of_Expiry.rawValue]
 ```
 
+### Detection
+If you enable this parameter, document focus check will be omitted:
+```swift
+docReaderInstance.processParams.disableFocusingCheck = true/false
+```
+
 ## Functionality
 ### Camera Frame
 
@@ -162,12 +168,6 @@ docReaderInstanse.functionality.orientation = DocReaderOrientation.PORTRAIT
 Set the frame resolution. Use on of [`AVCaptureSession.Preset`](https://developer.apple.com/documentation/avfoundation/avcapturesession/preset) members:
 ```swift
 docReaderInstanse.functionality.videoSessionPreset = AVCaptureSession.Preset.hd1920x1080
-```
-
-### Skip Frames
-If set, unfocused frames will be skipped:
-```swift
-docReaderInstanse.functionality.skipFocusingFrames = true/false
 ```
 
 ### Single Result
