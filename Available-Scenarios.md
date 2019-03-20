@@ -1,4 +1,4 @@
-**Scenario** is the **main settings** for DocumentReader SDK. It controls all scanning process of Core framework. Depending on the selected scenario Core could working in different ways. You could get all available scenario **after initialization** in code:
+**Scenario** is the **main setting** for DocumentReader SDK. It controls all scanning process of Core framework. Depending on the selected scenario Core can work in different ways. You can get all available scenarios **after initialization** in code:
 
 ### Swift
 ```swift
@@ -15,6 +15,6 @@ for (Scenario *scenario in docReaderInstance.availableScenarios) {
 }
 ```
 
-Class `Scenario` contains two main properties:
-* **identifier** - string identifier, you should use it to set scenario for DocumentReader SDK.
-* **scenarioDescription** - description of scenario that describe how that scenario could be used.
+`Scenario` class contains two main properties:
+* **identifier** - string identifier, you should use it to set a scenario for DocumentReader SDK.
+* **scenarioDescription** - description of the scenario that describes how a scenario can be used.
