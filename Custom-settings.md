@@ -83,7 +83,7 @@ docReaderInstance.processParams.barcodeTypes = [BarcodeType.Aztec.rawValue, Barc
 ```
 
 ### Filters
-Set the list of the document ID's to process. All documents will be processed, if empty:
+Set the [list of the document ID's](https://downloads.regulaforensics.com/work/SDK/doc/AllDocs/Documents%20List.xls) to process. All documents will be processed, if empty:
 ```swift
 docReaderInstance.processParams.documentIDList = [-274257313, -2004898043]
 ```
