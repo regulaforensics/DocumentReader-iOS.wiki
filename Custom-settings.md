@@ -14,7 +14,6 @@
   * [Orientation](#orientation)
   * [Video Settings](#video-settings)
   * [Single Result](#single-result)
-  * [Camera Session](#camera-session)
   * [Back or Front camera](#back-or-front-camera)
 * [Customization](#customization)
   * [Camera Frame](#camera-frame-1)
@@ -26,6 +25,8 @@
   * [Loading Indicator](#loading-indicator)
   * [Background](#background)
 * [Version](#version)
+* [Other](#other)
+  * [Camera Session](#camera-session)
 
 ## Process Params
 ### Multipage Processing
@@ -46,27 +47,27 @@ docReaderInstance.processParams.dateFormat = "dd-mm-yyyy"
 
 If set, CORE logs will be written to the console:
 ```swift
-docReaderInstanse.processParams.logs = true/false
+docReaderInstance.processParams.logs = true/false
 ```
 
 If set, input images will be saved (in case of reading problems). Turn on/off images saving:
 ```swift
-docReaderInstanse.processParams.debugSaveImages = true/false
+docReaderInstance.processParams.debugSaveImages = true/false
 ```
 
 If set, input images will be cropped and saved. Turn on/off image saving:
 ```swift
-docReaderInstanse.processParams.debugSaveCroppedImages = true/false
+docReaderInstance.processParams.debugSaveCroppedImages = true/false
 ```
 
 If set, deep logs will be saved (in case of reading problems). Turn on/off logs saving:
 ```swift
-docReaderInstanse.processParams.debugSaveLogs = true/false
+docReaderInstance.processParams.debugSaveLogs = true/false
 ```
 
 Allows you to get the path to the folder of the current session. Before using this, enable save logs. Each new session provides different path:
 ```swift
-docReaderInstanse.processParams.sessionLogFolder
+docReaderInstance.processParams.sessionLogFolder
 ```
 
 ### Scenario
@@ -106,7 +107,7 @@ docReaderInstance.processParams.disableFocusingCheck = true/false
 
 Set this setting to override default cropping frame on camera activity provided by scenario using one of [**DocReaderFrame**](DocReaderFrame-description) members:
 ```swift
-docReaderInstanse.functionality.cameraFrame = DocReaderFrame.max
+docReaderInstance.functionality.cameraFrame = DocReaderFrame.max
 ```
 Frame is cropped by camera frame. If you set the camera frame to full screen, CORE will crop frame by phone borders. Using this setting may lead to lower performance because of huge frame size. Any changes which are connected with camera frame alter scanning process. You can also set the [camera frame width](#camera-frame-1).
 
@@ -116,32 +117,32 @@ Frame is cropped by camera frame. If you set the camera frame to full screen, CO
 
 Show/hide torch button:
 ```swift
-docReaderInstanse.functionality.showTorchButton = true/false
+docReaderInstance.functionality.showTorchButton = true/false
 ```
 
-You can close camera view manually by using `DocumentReader.Instance().stopScanner()` function. Show/hide close button:
+You can close camera view manually by using `docReaderInstance.stopScanner()` function. Show/hide close button:
 ```swift
-docReaderInstanse.functionality.showCloseButton = true/false
+docReaderInstance.functionality.showCloseButton = true/false
 ```
 
 _Capture_ allows to take picture and process it as single frame. Show/hide _capture_ button:
 ```swift
-docReaderInstanse.functionality.showCaptureButton = true/false
+docReaderInstance.functionality.showCaptureButton = true/false
 ```
 
 If set, frame expanding button will be shown on video capture screen. Show/hide change frame button:
 ```swift
-docReaderInstanse.functionality.showChangeFrameButton = true/false
+docReaderInstance.functionality.showChangeFrameButton = true/false
 ```
 
 Show/hide skip next page button:
 ```swift
-docReaderInstanse.functionality.showSkipNextPageButton = true/false
+docReaderInstance.functionality.showSkipNextPageButton = true/false
 ```
 
 Show/hide the button for switching between cameras during processing:
 ```swift
-docReaderInstanse.functionality.showCameraSwitchBtn = true/false
+docReaderInstance.functionality.showCameraSwitchBtn = true/false
 ```
 
 
@@ -149,43 +150,37 @@ docReaderInstanse.functionality.showCameraSwitchBtn = true/false
 
 DocumentReader will receive data from Motion Sensor and pause scanning when device is moving. Turn on/off video capture motion control:
 ```swift
-docReaderInstanse.functionality.videoCaptureMotionControl = true/false
+docReaderInstance.functionality.videoCaptureMotionControl = true/false
 ```
 
 If set, scanning will be paused while camera is focusing (it can decrease camera processing speed):
 ```swift
-docReaderInstanse.functionality.skipFocusingFrames = true/false
+docReaderInstance.functionality.skipFocusingFrames = true/false
 ```
 
 ### Orientation
 
 Defines orientation of activities by using one of [`DocReaderOrientation`](DocReaderOrientation-description) members:
 ```swift
-docReaderInstanse.functionality.orientation = DocReaderOrientation.PORTRAIT
+docReaderInstance.functionality.orientation = DocReaderOrientation.PORTRAIT
 ```
 
 ### Video settings
 Set the frame resolution. Use on of [`AVCaptureSession.Preset`](https://developer.apple.com/documentation/avfoundation/avcapturesession/preset) members:
 ```swift
-docReaderInstanse.functionality.videoSessionPreset = AVCaptureSession.Preset.hd1920x1080
+docReaderInstance.functionality.videoSessionPreset = AVCaptureSession.Preset.hd1920x1080
 ```
 
 ### Single Result
 If set, the result will be displayed as soon as it is received:
 ```swift
-docReaderInstanse.functionality.singleResult = true/false
-```
-
-### Camera Session
-If set, camera session will be paused as soon as the result is received:
-```swift
-docReaderInstanse.functionality.cameraSessionIsPaused = true/false
+docReaderInstance.functionality.singleResult = true/false
 ```
 
 ### Back or Front camera
 You can set [`AVCaptureDevice.Position`](https://developer.apple.com/documentation/avfoundation/avcapturedevice/position) for video session:
 ```swift
-docReaderInstanse.functionality.cameraPosition = AVCaptureDevice.Position.back
+docReaderInstance.functionality.cameraPosition = AVCaptureDevice.Position.back
 ```
 
 ## Customization
@@ -230,7 +225,7 @@ docReaderInstance.customization.status
 
 Turn on/off status message:
 ```swift
-docReaderInstanse.customization.showStatusMessages = true/false
+docReaderInstance.customization.showStatusMessages = true/false
 ```
 
 Set the text font for the status message, so-called hint message:
@@ -245,7 +240,7 @@ docReaderInstance.customization.statusTextColor
 
 Allows you to change the location of the status. For example, if you set the multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, the message will be centered. If multiplier is equal to zero, default location will be used:
 ```swift
-docReaderInstanse.customization.statusPositionMultiplier = 0.5
+docReaderInstance.customization.statusPositionMultiplier = 0.5
 ```
 
 ### Result Status Message
@@ -254,7 +249,7 @@ docReaderInstanse.customization.statusPositionMultiplier = 0.5
 
 Turn on/off result status message:
 ```swift
-docReaderInstanse.customization.showResultStatusMessages = true/false
+docReaderInstance.customization.showResultStatusMessages = true/false
 ```
 
 Set the text font for the current status:
@@ -274,7 +269,7 @@ docReaderInstance.customization.resultStatusBackgroundColor
 
 Allows you to change the location of the results status. For example, if you set the multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, the message will be centered. If multiplier is equal to zero, default location will be used:
 ```java
-docReaderInstanse.customization.resultStatusPositionMultiplier = 0.5
+docReaderInstance.customization.resultStatusPositionMultiplier = 0.5
 ```
 
 ### Animation
@@ -293,17 +288,17 @@ docReaderInstance.customization.showNextPageAnimation = true/false
 
 You can set image for help animation. If not set, default image will be used:
 ```swift
-docReaderInstanse.customization.helpAnimationImage = icon
+docReaderInstance.customization.helpAnimationImage = icon
 ```
 
 You can set front image for multipage animation. If not set, default image will be used:
 ```swift
-docReaderInstanse.customization.multipageAnimationFrontImage = icon
+docReaderInstance.customization.multipageAnimationFrontImage = icon
 ```
 
 You can set back image for multipage animation. If not set, default image will be used:
 ```swift
-docReaderInstanse.customization.multipageAnimationBackImage = icon
+docReaderInstance.customization.multipageAnimationBackImage = icon
 ```
 
 ### Visual Elements
@@ -321,7 +316,7 @@ docReaderInstance.customization.tintColor
 
 Hex string of page skipping button background:
 ```swift
-docReaderInstanse.customization.multipageButtonBackgroundColor
+docReaderInstance.customization.multipageButtonBackgroundColor
 ```
 
 ### Loading Indicator
@@ -344,52 +339,59 @@ docReaderInstance.customization.showBackgroundMask = true/false
 
 Allows to set image within [camera frame](Customization#camera-frame):
 ```swift
-docReaderInstanse.customization.borderBackgroundImage = icon
+docReaderInstance.customization.borderBackgroundImage = icon
 ```
 
 ## Version
 To get the API version use:
 ```swift
-docReaderInstanse.version.api
+docReaderInstance.version.api
 ```
 
 To get the CORE version use:
 ```swift
-docReaderInstanse.version.core
+docReaderInstance.version.core
 ```
 
 To get the CORE mode use:
 ```swift
-docReaderInstanse.version.coreMode
+docReaderInstance.version.coreMode
 ```
 
 
 Allows you to get database id, e.g. KAZ:
 ```swift
-docReaderInstanse.version.database.databaseID
+docReaderInstance.version.database.databaseID
 ```
 
 To get the database version use:
 ```swift
-docReaderInstanse.version.database.version
+docReaderInstance.version.database.version
 ```
 
 Allows you to get the database export date:
 ```swift
-docReaderInstanse.version.database.date
+docReaderInstance.version.database.date
 ```
 
 To get the list of supported database documents use:
 ```swift
-docReaderInstanse.version.database.databaseDescription
+docReaderInstance.version.database.databaseDescription
 ```
 
 Allows to get the number of supported database countries:
 ```swift
-docReaderInstanse.version.database.countriesNumber
+docReaderInstance.version.database.countriesNumber
 ```
 
 Allows to get the number of supported database documents:
 ```swift
-docReaderInstanse.version.database.documentsNumber
+docReaderInstance.version.database.documentsNumber
+```
+
+## Other
+### Camera Session
+If set, camera session will be paused as soon as the result is received:
+```swift
+docReaderInstance.cameraSessionIsPaused = true/false
 ```
