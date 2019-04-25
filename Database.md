@@ -1,3 +1,9 @@
+Database stores the documents' data. It's mandatory to have `db.dat` file if type of the document, OCR zone information should be recognized. If MRZ, Barcode recognition or image cropping are used, there is no need to have the `db.dat` file.
+
+**Note**: After db.dat is added, it'll be unpacked and a few new files will be created.
+
+The options to get the `db.dat` file are presented below.
+
 ### Prepare database
 For reduce your package size database (`db.dat` file) can be obtained from the network. In order to donwload `db.dat` file you should know its identifier, all database identifiers you can find on https://licensing.regulaforensics.com.
 ```swift
