@@ -1,11 +1,11 @@
 After scanning process is completed, `DocumentReaderResult` instance will be received. Result contains different result types:
-* **document type result** (_documentType_);
-* **text result** (_textResult_);
-* **graphic result** (_graphicResult_);
-* **JSON result** (_jsonResult_);
+* **document type result** ([_documentType_](#document-type-result));
+* **text result** ([_textResult_](#text-result));
+* **graphic result** ([_graphicResult_](#graphic-result));
+* **JSON result** ([_jsonResult_](#json-result));
 * **position of document blank result** (_documentPosition_);
 * **position of found Barcode result** (_barcodePosition_);
-* **image quality group result** (_imageQualityGroup_);
+* **image quality group result** ([_imageQualityGroup_](#image-quality-group));
 * **overall result** (_overallResult_). It's a summary of all results, one of `CheckResult` enumeration values. If at least one result status was negative, overall result will be negative.
 * **resolution type result** (_resolutionType_). It's an image resolution, one of `ResolutionType` enumeration values.
 
@@ -30,14 +30,14 @@ These parameters are presented in `DocumentReaderTextResult` class.
 
 Parameter | Description
 --- | ---
-**fieldType** | Field logical type, one of [`FieldType`](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description) values. Enumeration contains identifiers determining the logical type of the text data obtained while reading MRZ, document filling fields and barcodes
+**fieldType** | Field logical type, one of [`FieldType`](FieldType-description) values. Enumeration contains identifiers determining the logical type of the text data obtained while reading MRZ, document filling fields and barcodes
 **fieldName** | Title of the `fieldType`
 **lcid** | ID of language-culture to differentiate one field of the same type from another (for example Belarus Passport Page # 31 – Belarusian and Russian fields of the same type). `LCID` enumeration contains available enumeration values
 **lcidName** | Title of the `lcid`
 **sourceType** | Identifies zone whence data was extracted. `ResultType` enumeration contains enumeration values
 **value** | Value which was obtained
 **originalValue** | Checks whether a value has been modified or not and returns the original value
-**boundRect** | Field rectangular area coordinates on the image (for document filling fields reading results `visualOCRExtended`)
+**boundRect** | Field rectangular area coordinates on the image (for document filling fields reading results `visualOCRExtended` (`ResultType` enumeration))
 **validity** | Identifies verification result. `FieldVerificationResult` enumeration contains possible conditions
 **comparison** | Contains a comparison result of the field value, which is received from several zones
 **status** | Stores one of `CheckResult` enumeration which contains identifiers determining the result of a single document security check
@@ -50,7 +50,7 @@ Parameter | Description
 **sourceType** | Identifies zone whence data was extracted. `ResultType` class contains enumeration values
 **fieldType** | Field logical type, one of `GraphicFieldType` values. Enumeration contains identifiers determining the logical type of the graphic data obtained while reading document filling fields or barcodes
 **fieldName** | Title of the `fieldType`
-**boundRect** | Field rectangular area coordinates on the image (for document filling fields reading results `visualOCRExtended`)
+**boundRect** | Field rectangular area coordinates on the image (for document filling fields reading results `visualOCRExtended` (`ResultType` enumeration))
 **value** | Value which was obtained
 **lightType** | Light type, one of `GraphicFieldLight` values. Enumeration contains a set of identifiers used for identifying document reader possibilities, specifying lighting schemes for scanning etc.
 **lightName** | Title of the `lightType`
@@ -76,7 +76,7 @@ Parameter | Description
 
 ## Extra Functions
 
-If you know exactly what type of text data you will need to get (see [`FieldType`](https://github.com/regulaforensics/DocumentReader-iOS/wiki/FieldType-description) enumeration description), the fastest way to get the information from `DocumentReaderResult` instance is use special functions:
+If you know exactly what type of text data you will need to get (see [`FieldType`](FieldType-description) enumeration description), the fastest way to get the information from `DocumentReaderResult` instance is use special functions:
 
 ### Swift
 ```swift
@@ -98,7 +98,7 @@ NSString *dateOfBirth = [resultInstance getTextFieldValueByTypeWithFieldType:Fie
 NSString *documentNumber = [resultInstance getTextFieldValueByTypeWithFieldType:FieldTypeFt_Document_Number];
 ```
 
-Also you can get images from graphic fields by this way:
+Also you can get images from [graphic fields](#graphic-result) by this way:
 
 ### Swift
 ```swift
@@ -116,7 +116,7 @@ resultInstance.result.getGraphicFieldImageByType(fieldType: .gf_Portrait)
 [resultInstance getGraphicFieldImageByTypeWithFieldType:GraphicFieldTypeGf_Portrait];
 ```
 
-You can go through all text fields, `DocumentReaderTextField` instances. `DocumentReaderTextField` instance contains different `DocumentReaderValue` instances from different sources (MRZ, OCR, Barcode, RFID). So to get values faster you can use `getTextFieldValueByType` function:
+You can go through all text fields, [`DocumentReaderTextField`](#text-result) instances. [`DocumentReaderTextField`](#text-result) instance contains different `DocumentReaderValue` instances from different sources (MRZ, OCR, Barcode, RFID). So to get values faster you can use `getTextFieldValueByType` function:
 
 ### Swift
 ```swift
