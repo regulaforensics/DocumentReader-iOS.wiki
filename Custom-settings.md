@@ -165,6 +165,8 @@ Defines orientation of activities by using one of [`DocReaderOrientation`](DocRe
 docReaderInstance.functionality.orientation = DocReaderOrientation.PORTRAIT
 ```
 
+**Note**: Make sure that selected orientation corresponds to your application’s orientation. Otherwise, it may lead to unexpected behaviour.
+
 ### Video settings
 Set the frame resolution. Use on of [`AVCaptureSession.Preset`](https://developer.apple.com/documentation/avfoundation/avcapturesession/preset) members:
 ```swift
